@@ -7,9 +7,9 @@ lang: "ja"
 
 <p class="wp-block-paragraph" id="course-guide"><strong>日本語：</strong><a href="#intermediate-ja">中級ミクロ経済学・ゲーム理論</a> ｜ <a href="#advanced-ja">上級ミクロ経済学（準備中）</a><br><strong>English:</strong> <a href="#intermediate-en">Intermediate Microeconomics</a> | <a href="#advanced-en">Advanced Microeconomics</a></p>
 
-ミクロ経済学関係の講義資料を共有しています。
+経済学の学習に役立つ読み物と、ミクロ経済学の講義資料を掲載しています。
 
-This page lists course materials in Microeconomics courses.
+This page offers readings on studying economics and course materials for microeconomics courses.
 
 ## 読み物 / Readings
 

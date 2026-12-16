@@ -13,6 +13,7 @@ for(const [dir,base] of [['dist-github','/'],['dist-cloudflare','/']]){
   const path=`${dir}${canonicalRoute(p.route)}index.html`;
   const html=fs.readFileSync(path,'utf8');const $=load(html);
   if(p.id==='course-materials'){
+   p.text=p.text.replace(normalize('ミクロ経済学関係の講義資料を共有しています。 This page lists course materials in Microeconomics courses.'),normalize('経済学の学習に役立つ読み物と、ミクロ経済学の講義資料を掲載しています。 This page offers readings on studying economics and course materials for microeconomics courses.'));
    const guide=$('.essay-guide');
    assert.deepEqual(guide.find('a').toArray().map(a=>$(a).attr('href')),['/studying-economics/#ja','/studying-economics/#en']);
    assert.equal(guide.text().trim(),'経済学を学びたい方へ：経済理論の特徴と学び方のポイントFor those who want to study economics: what economic theory is and how to study it');

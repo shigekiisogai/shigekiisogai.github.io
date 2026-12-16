@@ -10,7 +10,9 @@ for(const [name,hash] of Object.entries(baseline)){
  if(name==='home')original=original.replace('>Resources / 資料</a>','>Course Materials</a>');
  if(name===revision.blogRemoval.pageId)original=body+revision.blogRemoval.removedSuffix;
  if(name==='course-materials'){
-  const [ja,en,directory,...sections]=revision.originalMaterialsBody.trimStart().split('\n\n');
+  const ja='経済学の学習に役立つ読み物と、ミクロ経済学の講義資料を掲載しています。';
+  const en='This page offers readings on studying economics and course materials for microeconomics courses.';
+  const [,,directory,...sections]=revision.originalMaterialsBody.trimStart().split('\n\n');
   const guide='<p class="essay-guide"><a lang="ja" href="/studying-economics/#ja">経済学を学びたい方へ：経済理論の特徴と学び方のポイント</a><br><a lang="en" href="/studying-economics/#en">For those who want to study economics: what economic theory is and how to study it</a></p>';
   assert.equal(body,'\n\n'+[directory,ja,en,'## 読み物 / Readings',guide,'## 講義資料 / Course Materials',...sections].join('\n\n').replaceAll('<h2','<h3').replaceAll('</h2','</h3'),'Approved course materials without retired course sections');
   original=revision.originalMaterialsBody;
