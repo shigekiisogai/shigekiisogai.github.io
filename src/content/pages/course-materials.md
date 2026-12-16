@@ -9,6 +9,8 @@ lang: "ja"
 
 This page lists course materials in Microeconomics courses.
 
+<p class="essay-guide"><a lang="ja" href="/studying-economics/#ja">経済学を学びたい方へ：経済理論の特徴と学び方のポイント</a><br><a lang="en" href="/studying-economics/#en">For those who want to study economics: what economic theory is and how to study it</a></p>
+
 <p class="wp-block-paragraph" id="course-guide"><strong>日本語：</strong><a href="#intermediate-ja">中級ミクロ経済学・ゲーム理論</a> ｜ <a href="#advanced-ja">上級ミクロ経済学（準備中）</a><br><strong>English:</strong> <a href="#intermediate-en">Intermediate Microeconomics</a> | <a href="#advanced-en">Advanced Microeconomics</a></p>
 
 <h2 id="intermediate-ja" class="wp-block-heading">ミクロ経済学(学部中級レベル）</h2>

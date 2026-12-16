@@ -9,7 +9,9 @@ for(const [name,hash] of Object.entries(baseline)){
  let original=body;
  if(name===revision.blogRemoval.pageId)original=body+revision.blogRemoval.removedSuffix;
  if(name==='course-materials'){
-  assert.equal(body,revision.originalMaterialsBody,'Approved course materials without retired course sections');
+  const intro='This page lists course materials in Microeconomics courses.';
+  const guide='<p class="essay-guide"><a lang="ja" href="/studying-economics/#ja">経済学を学びたい方へ：経済理論の特徴と学び方のポイント</a><br><a lang="en" href="/studying-economics/#en">For those who want to study economics: what economic theory is and how to study it</a></p>';
+  assert.equal(body,revision.originalMaterialsBody.replace(intro,intro+'\n\n'+guide),'Approved course materials without retired course sections');
   original=revision.originalMaterialsBody;
  }
  if(name==='teaching'){
