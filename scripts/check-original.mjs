@@ -10,6 +10,7 @@ let checks=0;
 for(const [dir,base] of [['dist-github','/'],['dist-cloudflare','/']]){
  for(const baseline of pages.filter(p=>!revision.excludedCourses.includes(p.id))){
   const p=approvedBlogPage(baseline,revision.blogRemoval);
+  if(p.id==='japanese')p.text=p.text.replace(normalize('（名目上はAssociate Professor相当でしたが，実際にはテニュアトラックのAssistant Professor相当）'),'');
   const path=`${dir}${canonicalRoute(p.route)}index.html`;
   const html=fs.readFileSync(path,'utf8');const $=load(html);
   if(p.id==='course-materials'){

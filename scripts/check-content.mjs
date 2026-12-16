@@ -9,6 +9,7 @@ for(const [name,hash] of Object.entries(baseline)){
  let original=body;
  if(name==='home')original=original.replace('>Resources / 資料</a>','>Course Materials</a>');
  if(name===revision.blogRemoval.pageId)original=body+revision.blogRemoval.removedSuffix;
+ if(name==='japanese')original=original.replace('副教授をしておりました．','副教授（名目上はAssociate Professor相当でしたが，実際にはテニュアトラックのAssistant Professor相当）をしておりました．');
  if(name==='course-materials'){
   const ja='経済学の学習に役立つ読み物と、ミクロ経済学の講義資料を掲載しています。';
   const en='This page offers readings on studying economics and course materials for microeconomics courses.';
