@@ -1,19 +1,23 @@
 ---
-title: "Course Materials/講義資料"
+title: "Resources / 資料"
 route: "/course-materials/"
 source: "https://shigekiisogai.wordpress.com/%E8%AC%9B%E7%BE%A9%E8%B3%87%E6%96%99-course-materials/"
 lang: "ja"
 ---
 
+<p class="wp-block-paragraph" id="course-guide"><strong>日本語：</strong><a href="#intermediate-ja">中級ミクロ経済学・ゲーム理論</a> ｜ <a href="#advanced-ja">上級ミクロ経済学（準備中）</a><br><strong>English:</strong> <a href="#intermediate-en">Intermediate Microeconomics</a> | <a href="#advanced-en">Advanced Microeconomics</a></p>
+
 ミクロ経済学関係の講義資料を共有しています。
 
 This page lists course materials in Microeconomics courses.
 
+## 読み物 / Readings
+
 <p class="essay-guide"><a lang="ja" href="/studying-economics/#ja">経済学を学びたい方へ：経済理論の特徴と学び方のポイント</a><br><a lang="en" href="/studying-economics/#en">For those who want to study economics: what economic theory is and how to study it</a></p>
 
-<p class="wp-block-paragraph" id="course-guide"><strong>日本語：</strong><a href="#intermediate-ja">中級ミクロ経済学・ゲーム理論</a> ｜ <a href="#advanced-ja">上級ミクロ経済学（準備中）</a><br><strong>English:</strong> <a href="#intermediate-en">Intermediate Microeconomics</a> | <a href="#advanced-en">Advanced Microeconomics</a></p>
+## 講義資料 / Course Materials
 
-<h2 id="intermediate-ja" class="wp-block-heading">ミクロ経済学(学部中級レベル）</h2>
+<h3 id="intermediate-ja" class="wp-block-heading">ミクロ経済学(学部中級レベル）</h3>
 
 対象授業: Microeconomics (GBC), ゲーム理論、ゲーム理論（帝塚山大学）。  
 対象読者: ミクロ経済学の初学者に、始めから丁寧にミクロ経済学の各トピックを解説することを目的としています。比較的平易な数学を使用していますが、適宜解説を理解すれば問題ありません。
@@ -33,7 +37,7 @@ This page lists course materials in Microeconomics courses.
 
 <a href="#course-guide">科目一覧へ戻る / Back to course guide</a>
 
-<h2 id="intermediate-en" class="wp-block-heading">Microeconomics (Intermediate Level)</h2>
+<h3 id="intermediate-en" class="wp-block-heading">Microeconomics (Intermediate Level)</h3>
 
 For Microeconomics (GBC).  
 The lecture notes aim to introduce microeconomics with readers of various backgrounds. While we use simple mathematics, the reader can understand the materials by reading the notes step by step.
@@ -59,14 +63,14 @@ Microeconomics 2026 @UofHyogo
 
 <a href="#course-guide">科目一覧へ戻る / Back to course guide</a>
 
-<h2 id="advanced-ja" class="wp-block-heading">上級ミクロ経済学（準備中）</h2>
+<h3 id="advanced-ja" class="wp-block-heading">上級ミクロ経済学（準備中）</h3>
 
 主な対象授業: Advanced Microeconomics (GBC)。  
 対象読者: 基本的なミクロ経済学を理解している読者に、より研究のフロンティアに近い内容を解説することを目指しています。これを読むことで、ミクロ経済学の研究論文を読めるようになることが期待できます。扱う数学は比較的高度なものですが、解説をきちんと理解していけば理解できるはずです。特に、<strong>学部生だから理解できないということは決してありません</strong>。
 
 <a href="#course-guide">科目一覧へ戻る / Back to course guide</a>
 
-<h2 id="advanced-en" class="wp-block-heading">Advanced Microeconomics</h2>
+<h3 id="advanced-en" class="wp-block-heading">Advanced Microeconomics</h3>
 
 For Advanced Microeconomics (GBC) and Microeconomics (DGB).  
 The notes aim to explain advanced research topics of microeconomics. After completing this notes, students will be able to start reading academic papers in microeconomics.

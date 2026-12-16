@@ -66,4 +66,4 @@ Advanced Micro Theory (graduate)
 Applied Microeconomic Theory II (graduate)  
 Theory of Industrial Organization (graduate)
 
-<a href="/course-materials/">Course Materials / 講義資料</a>
+<a href="/course-materials/">Resources / 資料</a>

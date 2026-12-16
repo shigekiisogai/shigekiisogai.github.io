@@ -23,7 +23,8 @@ for(const course of revision.excludedCourses){
 for(const dir of ['dist-github','dist-cloudflare']){
  const materialHtml=fs.readFileSync(dir+'/course-materials/index.html','utf8');
  const materials=links(materialHtml), materialPage=load(materialHtml);
- assert.deepEqual(materialPage('h2').toArray().map(h=>materialPage(h).text()),['ミクロ経済学(学部中級レベル）','Microeconomics (Intermediate Level)','上級ミクロ経済学（準備中）','Advanced Microeconomics']);
+ assert.deepEqual(materialPage('.entry-content h2').toArray().map(h=>materialPage(h).text()),['読み物 / Readings','講義資料 / Course Materials']);
+ assert.deepEqual(materialPage('.entry-content h3').toArray().map(h=>materialPage(h).text()),['ミクロ経済学(学部中級レベル）','Microeconomics (Intermediate Level)','上級ミクロ経済学（準備中）','Advanced Microeconomics']);
  for(const course of revision.excludedCourses){
   const title=records.find(r=>r.course===course).courseTitle;
   assert(!materialPage('body').text().replace(/\s+/gu,' ').includes(title.replace(/\s+/gu,' ')),course+': retired title absent');
@@ -47,7 +48,7 @@ for(const dir of ['dist-github','dist-cloudflare']){
  assert.deepEqual(teaching('.entry-content a').toArray().map(a=>teaching(a).attr('href')),['/course-materials/']);
  assert.equal(teaching('.resource-links,.course-directory').length,0,'Teaching resource links');
  const old=baseline.find(p=>p.id==='teaching').text.replace('過去に担当した授業','2024年以前に担当した授業').replace('(2019-2023,2026)','(2019-2023)');
- assert.equal(teaching('.entry-content').text().replace(/\s+/gu,''),('Course titles are given in English for courses taught in English and in Japanese for courses taught in Japanese, unless otherwise noted. 授業名は、原則として英語で行う講義は英語で、日本語で行う講義は日本語で表記しています。').replace(/\s+/gu,'')+'2026FallMicroeconomics(GraduateSchool)ResearchSeminarIThesisSeminarII（甲南大学）現代アメリカ経済2026Summer（東京都立大学）経済経営特別講義（Microeconomics）（英語講義）'+old+'CourseMaterials/講義資料','Teaching course names and history preserved');
+ assert.equal(teaching('.entry-content').text().replace(/\s+/gu,''),('Course titles are given in English for courses taught in English and in Japanese for courses taught in Japanese, unless otherwise noted. 授業名は、原則として英語で行う講義は英語で、日本語で行う講義は日本語で表記しています。').replace(/\s+/gu,'')+'2026FallMicroeconomics(GraduateSchool)ResearchSeminarIThesisSeminarII（甲南大学）現代アメリカ経済2026Summer（東京都立大学）経済経営特別講義（Microeconomics）（英語講義）'+old+'Resources/資料','Teaching course names and history preserved');
  const japanese=load(fs.readFileSync(dir+'/ja/index.html','utf8'));
  assert(!japanese('a').toArray().some(a=>revision.excludedCourses.some(id=>japanese(a).attr('href')?.includes(id))));
 }

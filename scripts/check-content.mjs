@@ -7,11 +7,12 @@ const baseline=JSON.parse(fs.readFileSync('provenance/body-sha256.json'));
 for(const [name,hash] of Object.entries(baseline)){
  const body=fs.readFileSync(`src/content/pages/${name}.md`,'utf8').split('---').slice(2).join('---');
  let original=body;
+ if(name==='home')original=original.replace('>Resources / 資料</a>','>Course Materials</a>');
  if(name===revision.blogRemoval.pageId)original=body+revision.blogRemoval.removedSuffix;
  if(name==='course-materials'){
-  const intro='This page lists course materials in Microeconomics courses.';
+  const [ja,en,directory,...sections]=revision.originalMaterialsBody.trimStart().split('\n\n');
   const guide='<p class="essay-guide"><a lang="ja" href="/studying-economics/#ja">経済学を学びたい方へ：経済理論の特徴と学び方のポイント</a><br><a lang="en" href="/studying-economics/#en">For those who want to study economics: what economic theory is and how to study it</a></p>';
-  assert.equal(body,revision.originalMaterialsBody.replace(intro,intro+'\n\n'+guide),'Approved course materials without retired course sections');
+  assert.equal(body,'\n\n'+[directory,ja,en,'## 読み物 / Readings',guide,'## 講義資料 / Course Materials',...sections].join('\n\n').replaceAll('<h2','<h3').replaceAll('</h2','</h3'),'Approved course materials without retired course sections');
   original=revision.originalMaterialsBody;
  }
  if(name==='teaching'){
@@ -22,7 +23,7 @@ for(const [name,hash] of Object.entries(baseline)){
   assert.ok(original.includes('## 2024年以前に担当した授業'));
   assert.ok(original.includes('(2019-2023)'));
   original=original.replace('## 2024年以前に担当した授業','## 過去に担当した授業').replace('(2019-2023)','(2019-2023, 2026)');
-  const suffix='\n<a href="/course-materials/">Course Materials / 講義資料</a>\n';
+  const suffix='\n<a href="/course-materials/">Resources / 資料</a>\n';
   assert.ok(original.endsWith(suffix));original=original.slice(0,-suffix.length);
  }
  assert.equal(createHash('sha256').update(original).digest('hex'),hash,name+' original provenance changed');

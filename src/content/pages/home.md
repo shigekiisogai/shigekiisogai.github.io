@@ -22,7 +22,7 @@ My current research studies cartel behavior through epistemic game theory.
 </ul>
 <div style="display:flex;flex-wrap:wrap;gap:12px">
 <a href="https://shigekiisogai.wordpress.com/research/" style="display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid #245c8f;border-radius:4px;color:#fff;background:#245c8f;font-weight:600;text-decoration:none">Research</a>
-<a href="https://shigekiisogai.wordpress.com/%e8%ac%9b%e7%be%a9%e8%b3%87%e6%96%99-course-materials/" style="display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid #245c8f;border-radius:4px;color:#245c8f;background:#fff;font-weight:600;text-decoration:none">Course Materials</a>
+<a href="https://shigekiisogai.wordpress.com/%e8%ac%9b%e7%be%a9%e8%b3%87%e6%96%99-course-materials/" style="display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid #245c8f;border-radius:4px;color:#245c8f;background:#fff;font-weight:600;text-decoration:none">Resources / 資料</a>
 </div>
 </div>
 <aside style="padding:20px;border:1px solid #d8dde4;border-radius:6px;background:#f6f7f9">
