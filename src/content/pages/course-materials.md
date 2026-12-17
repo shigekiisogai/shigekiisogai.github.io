@@ -5,7 +5,7 @@ source: "https://shigekiisogai.wordpress.com/%E8%AC%9B%E7%BE%A9%E8%B3%87%E6%96%9
 lang: "ja"
 ---
 
-<p class="wp-block-paragraph" id="course-guide"><strong>日本語：</strong><a href="#intermediate-ja">中級ミクロ経済学・ゲーム理論</a> ｜ <a href="#advanced-ja">上級ミクロ経済学（準備中）</a><br><strong>English:</strong> <a href="#intermediate-en">Intermediate Microeconomics</a> | <a href="#advanced-en">Advanced Microeconomics</a></p>
+<p class="wp-block-paragraph" id="course-guide"><strong>日本語：</strong><a href="#intermediate-ja">中級ミクロ経済学・ゲーム理論</a><br><strong>English:</strong> <a href="#intermediate-en">Intermediate Microeconomics</a> | <a href="#advanced-en">Advanced Microeconomics</a></p>
 
 経済学の学習に役立つ読み物と、ミクロ経済学の講義資料を掲載しています。
 
@@ -60,13 +60,6 @@ The lecture notes aim to introduce microeconomics with readers of various backgr
 Microeconomics 2026 @UofHyogo  
 <a href="https://drive.google.com/file/d/1IjSkQdxLnQgUeYnLKSr0PkZxIYeqklBr/view?usp=sharing" target="_blank" rel="noopener">Mock Exam</a>  
 <a href="https://drive.google.com/file/d/1XIJiSpJkAUPeSXgBk0ykNKzhgNV0xeZj/view?usp=sharing" target="_blank" rel="noopener">Solutions</a>
-
-<a href="#course-guide">科目一覧へ戻る / Back to course guide</a>
-
-<h3 id="advanced-ja" class="wp-block-heading">上級ミクロ経済学（準備中）</h3>
-
-主な対象授業: Advanced Microeconomics (GBC)。  
-対象読者: 基本的なミクロ経済学を理解している読者に、より研究のフロンティアに近い内容を解説することを目指しています。これを読むことで、ミクロ経済学の研究論文を読めるようになることが期待できます。扱う数学は比較的高度なものですが、解説をきちんと理解していけば理解できるはずです。
 
 <a href="#course-guide">科目一覧へ戻る / Back to course guide</a>
 

@@ -24,14 +24,15 @@ for(const dir of ['dist-github','dist-cloudflare']){
  const materialHtml=fs.readFileSync(dir+'/course-materials/index.html','utf8');
  const materials=links(materialHtml), materialPage=load(materialHtml);
  assert.deepEqual(materialPage('.entry-content h2').toArray().map(h=>materialPage(h).text()),['読み物 / Readings','講義資料 / Course Materials']);
- assert.deepEqual(materialPage('.entry-content h3').toArray().map(h=>materialPage(h).text()),['ミクロ経済学(学部中級レベル）','Microeconomics (Intermediate Level)','上級ミクロ経済学（準備中）','Advanced Microeconomics']);
+ assert.deepEqual(materialPage('.entry-content h3').toArray().map(h=>materialPage(h).text()),['ミクロ経済学(学部中級レベル）','Microeconomics (Intermediate Level)','Advanced Microeconomics']);
  for(const course of revision.excludedCourses){
   const title=records.find(r=>r.course===course).courseTitle;
   assert(!materialPage('body').text().replace(/\s+/gu,' ').includes(title.replace(/\s+/gu,' ')),course+': retired title absent');
  }
  for(const course of revision.excludedCourses) assert(!materialPage('.course-directory').text().replace(/\s+/gu,' ').includes(records.find(r=>r.course===course).courseTitle.replace(/\s+/gu,' ')),course+': retired title absent from directory');
  assert(!materialHtml.includes('EXAM DATE:')&&!materialHtml.includes('日時：'),'Exam administration remains in source and REPORT');
- for(const link of originalMaterials)assert(materials.some(l=>l.name===link.text&&l.url===link.href.replace('https://sisogai.github.io/teaching/index.html','/materials/interactive/')),'original Course Materials link preserved: '+link.href);
+ assert(!materialHtml.includes('advanced-ja'));
+ for(const link of originalMaterials.filter(l=>l.href!=='#advanced-ja'))assert(materials.some(l=>l.name===link.text&&l.url===link.href.replace('https://sisogai.github.io/teaching/index.html','/materials/interactive/')),'original Course Materials link preserved: '+link.href);
  for(const course of revision.excludedCourses)assert(!fs.existsSync(`${dir}/${course}`),'Excluded course generated: '+course);
  for(const file of walk(dir)){
   const data=fs.readFileSync(file,'utf8');
