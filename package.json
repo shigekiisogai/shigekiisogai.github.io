@@ -18,7 +18,7 @@
     "check:publish": "node scripts/check-publish.mjs"
   },
   "devDependencies": {
-    "astro": "7.4.2",
+    "astro": "7.5.2",
     "cheerio": "1.2.0",
     "turndown": "7.2.4",
     "wrangler": "4.152.0"
