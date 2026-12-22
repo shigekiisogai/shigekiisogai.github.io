@@ -11,13 +11,15 @@ for(const [name,hash] of Object.entries(baseline)){
  if(name===revision.blogRemoval.pageId)original=body+revision.blogRemoval.removedSuffix;
  if(name==='japanese')original=original.replace('副教授をしておりました．','副教授（名目上はAssociate Professor相当でしたが，実際にはテニュアトラックのAssistant Professor相当）をしておりました．');
  if(name==='course-materials'){
+  const mock='<strong>Mock exam and solutions (English):</strong>  \nMicroeconomics (2026 Fall)  \n<a href="/materials/advanced-micro/2026F_GradMicro_MockExam.pdf" target="_blank" rel="noopener">Mock Exam</a>  \n<a href="/materials/advanced-micro/2026F_GradMicro_MockExam_with_solutions.pdf" target="_blank" rel="noopener">Solutions</a>\n\n';
+  assert.equal(body.split('<em>Link not listed / リンク未掲載</em>\n\n'+mock).length,2,'Approved 2026 Fall mock exam block');
   const ja='経済学の学習に役立つ読み物と、ミクロ経済学の講義資料を掲載しています。';
   const en='This page offers readings on studying economics and course materials for microeconomics courses.';
   const [,,directory,...sections]=revision.originalMaterialsBody
    .replace(' ｜ <a href="#advanced-ja">上級ミクロ経済学（準備中）</a>','')
    .replace(/<h2 id="advanced-ja".*?(?=<h2 id="advanced-en")/s,'').trimStart().split('\n\n');
   const guide='<p class="essay-guide"><a lang="ja" href="/studying-economics/#ja">経済学を学びたい方へ：経済理論の特徴と学び方のポイント</a><br><a lang="en" href="/studying-economics/#en">For those who want to study economics: what economic theory is and how to study it</a></p>';
-  assert.equal(body,'\n\n'+[directory,ja,en,'## 読み物 / Readings',guide,'## 講義資料 / Course Materials',...sections].join('\n\n').replaceAll('<h2','<h3').replaceAll('</h2','</h3').replace('特に、<strong>学部生だから理解できないということは決してありません</strong>。',''),'Approved course materials without retired course sections');
+  assert.equal(body.replace(mock,''),'\n\n'+[directory,ja,en,'## 読み物 / Readings',guide,'## 講義資料 / Course Materials',...sections].join('\n\n').replaceAll('<h2','<h3').replaceAll('</h2','</h3').replace('特に、<strong>学部生だから理解できないということは決してありません</strong>。',''),'Approved course materials without retired course sections');
   original=revision.originalMaterialsBody;
  }
  if(name==='teaching'){
