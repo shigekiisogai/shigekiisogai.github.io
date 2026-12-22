@@ -74,8 +74,7 @@ The notes aim to explain advanced research topics of microeconomics. After compl
 <a href="https://drive.google.com/file/d/1JH18W8vCnM4uhPPKJASs5zA8XV7zcJHz/view?usp=sharing" target="_blank" rel="noopener">Advanced Microeconomics – Reference Edition</a> (If you aim to do research in microeconomics, consult this version)  
 <em>PDF revised: 2026/09/26</em>
 
-Problem Sets  
-<em>Link not listed / リンク未掲載</em>
+Problem Sets
 
 <strong>Mock exam and solutions (English):</strong>  
 Microeconomics (2026 Fall)  
