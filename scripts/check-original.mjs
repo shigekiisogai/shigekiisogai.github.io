@@ -21,7 +21,11 @@ for(const [dir,base] of [['dist-github','/'],['dist-cloudflare','/']]){
    p.text=p.text.replace(normalize('ミクロ経済学関係の講義資料を共有しています。 This page lists course materials in Microeconomics courses.'),normalize('経済学の学習に役立つ読み物と、ミクロ経済学の講義資料を掲載しています。 This page offers readings on studying economics and course materials for microeconomics courses.'));
    p.text=p.text.replace(normalize('Problem Sets Link not listed / リンク未掲載'),normalize('Problem Sets'));
    assert.ok(!$('.entry-content').text().includes('リンク未掲載'));
-   assert.equal($('.entry-content a[href^="/materials/advanced-micro/"]').length,0);
+   const mock=$('.entry-content p').filter((i,e)=>$(e).find('a[href^="/materials/advanced-micro/"]').length>0);
+   assert.equal(mock.length,1);
+   assert.equal(normalize(mock.text()),normalize('Mock exam and solutions (English): Microeconomics (2026 Fall) Mock Exam Solutions'));
+   assert.deepEqual(mock.find('a').toArray().map(a=>$(a).attr('href')),['/materials/advanced-micro/2026F_GradMicro_MockExam.pdf','/materials/advanced-micro/2026F_GradMicro_MockExam_with_solutions.pdf']);
+   mock.remove();
    const guide=$('.essay-guide');
    assert.deepEqual(guide.find('a').toArray().map(a=>$(a).attr('href')),['/studying-economics/#ja','/studying-economics/#en']);
    assert.equal(guide.text().trim(),'経済学を学びたい方へ：経済理論の特徴と学び方のポイントFor those who want to study economics: what economic theory is and how to study it');

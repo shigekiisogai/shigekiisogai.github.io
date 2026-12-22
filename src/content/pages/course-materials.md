@@ -76,4 +76,9 @@ The notes aim to explain advanced research topics of microeconomics. After compl
 
 Problem Sets
 
+<strong>Mock exam and solutions (English):</strong>  
+Microeconomics (2026 Fall)  
+<a href="/materials/advanced-micro/2026F_GradMicro_MockExam.pdf" target="_blank" rel="noopener">Mock Exam</a>  
+<a href="/materials/advanced-micro/2026F_GradMicro_MockExam_with_solutions.pdf" target="_blank" rel="noopener">Solutions</a>
+
 <a href="#course-guide">科目一覧へ戻る / Back to course guide</a>
